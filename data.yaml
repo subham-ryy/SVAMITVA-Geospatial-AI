@@ -1,0 +1,10 @@
+path: E:/yolo_data
+train: images/train
+val: images/val
+
+nc: 4
+names:
+  - Built_Up_Area
+  - Road
+  - Water_Body
+  - Utility

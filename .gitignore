@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+runs/
+*.pt
+*.tif
+*.gpkg
+*.png
+*.jpg
+*.txt
+.env
+.DS_Store
+data/
+processed/
+test_tiles/
+predictions/
